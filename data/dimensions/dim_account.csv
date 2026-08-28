@@ -1,0 +1,13 @@
+﻿AccountCode,Account,PnLGroup,PnLSection,DisplayOrder
+4000,Electricity Sales,Revenue,Revenue,10
+4010,Natural Gas Sales,Revenue,Revenue,20
+4020,Energy Services Revenue,Revenue,Revenue,30
+5000,Energy Procurement,COGS,Cost of Sales,40
+5010,Network & Balancing Fees,COGS,Cost of Sales,50
+6000,Payroll,OPEX,Operating Expenses,60
+6010,Logistics & Fleet,OPEX,Operating Expenses,70
+6020,Marketing & Commercial,OPEX,Operating Expenses,80
+6030,IT & Systems,OPEX,Operating Expenses,90
+6040,Facilities & Utilities,OPEX,Operating Expenses,100
+6050,Professional Services,OPEX,Operating Expenses,110
+7000,Depreciation & Amortization,D&A,Depreciation,120

@@ -1,0 +1,5 @@
+﻿BusinessUnitKey,BusinessUnit,BUCode,Weight
+1,Retail Supply,RET,1.25
+2,Power Trading,PWR,1.15
+3,Natural Gas,GAS,1.05
+4,Energy Services,ESE,0.72

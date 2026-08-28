@@ -1,0 +1,9 @@
+﻿CostCenterKey,CostCenter,CostCenterCode
+1,Retail Operations,CC-RET
+2,Trading Desk,CC-TRD
+3,Gas Operations,CC-GAS
+4,Energy Services Delivery,CC-ESE
+5,Corporate Finance,CC-FIN
+6,IT & Digital,CC-IT
+7,Commercial & Marketing,CC-COM
+8,Operations & Facilities,CC-OPS

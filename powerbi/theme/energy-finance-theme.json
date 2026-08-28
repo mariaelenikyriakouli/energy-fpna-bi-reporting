@@ -1,0 +1,14 @@
+{
+  "name": "Energy Finance Portfolio",
+  "dataColors": [
+    "#0B5CAD",
+    "#2684FF",
+    "#00A36C",
+    "#F5A623",
+    "#6B7280",
+    "#B42318"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#0B5CAD"
+}

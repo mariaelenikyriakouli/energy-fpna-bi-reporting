@@ -1,0 +1,25 @@
+﻿ProjectID,Project,Year,CashFlowEUR
+CAPEX-001,Solar PV & Battery Storage,0,-2100000
+CAPEX-001,Solar PV & Battery Storage,1,470000
+CAPEX-001,Solar PV & Battery Storage,2,510000
+CAPEX-001,Solar PV & Battery Storage,3,555000
+CAPEX-001,Solar PV & Battery Storage,4,590000
+CAPEX-001,Solar PV & Battery Storage,5,620000
+CAPEX-001,Solar PV & Battery Storage,6,650000
+CAPEX-001,Solar PV & Battery Storage,7,690000
+CAPEX-002,Fleet Electrification,0,-4200000
+CAPEX-002,Fleet Electrification,1,760000
+CAPEX-002,Fleet Electrification,2,825000
+CAPEX-002,Fleet Electrification,3,885000
+CAPEX-002,Fleet Electrification,4,940000
+CAPEX-002,Fleet Electrification,5,995000
+CAPEX-002,Fleet Electrification,6,1050000
+CAPEX-002,Fleet Electrification,7,1100000
+CAPEX-003,Distribution Hub Automation,0,-3500000
+CAPEX-003,Distribution Hub Automation,1,430000
+CAPEX-003,Distribution Hub Automation,2,470000
+CAPEX-003,Distribution Hub Automation,3,510000
+CAPEX-003,Distribution Hub Automation,4,550000
+CAPEX-003,Distribution Hub Automation,5,585000
+CAPEX-003,Distribution Hub Automation,6,610000
+CAPEX-003,Distribution Hub Automation,7,630000

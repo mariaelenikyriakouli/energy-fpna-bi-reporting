@@ -1,0 +1,109 @@
+// ============================================================
+// Energy FP&A & Business Intelligence Reporting
+// Author: Maria Eleni Kyriakouli
+// ============================================================
+
+Actual :=
+CALCULATE(
+    SUM(FactFinancials[AmountEUR]),
+    FactFinancials[Scenario] = "Actual"
+)
+
+Budget :=
+CALCULATE(
+    SUM(FactFinancials[AmountEUR]),
+    FactFinancials[Scenario] = "Budget"
+)
+
+Forecast :=
+CALCULATE(
+    SUM(FactFinancials[AmountEUR]),
+    FactFinancials[Scenario] = "Forecast"
+)
+
+Variance € :=
+[Actual] - [Budget]
+
+Variance % :=
+DIVIDE([Variance €], ABS([Budget]))
+
+Revenue Actual :=
+CALCULATE([Actual], DimAccount[PnLGroup] = "Revenue")
+
+Revenue Budget :=
+CALCULATE([Budget], DimAccount[PnLGroup] = "Revenue")
+
+COGS Actual :=
+CALCULATE([Actual], DimAccount[PnLGroup] = "COGS")
+
+COGS Budget :=
+CALCULATE([Budget], DimAccount[PnLGroup] = "COGS")
+
+Gross Profit Actual :=
+[Revenue Actual] + [COGS Actual]
+
+Gross Profit Budget :=
+[Revenue Budget] + [COGS Budget]
+
+Gross Margin % :=
+DIVIDE([Gross Profit Actual], [Revenue Actual])
+
+OPEX Actual :=
+CALCULATE([Actual], DimAccount[PnLGroup] = "OPEX")
+
+OPEX Budget :=
+CALCULATE([Budget], DimAccount[PnLGroup] = "OPEX")
+
+EBITDA Actual :=
+[Revenue Actual] + [COGS Actual] + [OPEX Actual]
+
+EBITDA Budget :=
+[Revenue Budget] + [COGS Budget] + [OPEX Budget]
+
+EBITDA Variance € :=
+[EBITDA Actual] - [EBITDA Budget]
+
+EBITDA Variance % :=
+DIVIDE([EBITDA Variance €], ABS([EBITDA Budget]))
+
+EBITDA Margin % :=
+DIVIDE([EBITDA Actual], [Revenue Actual])
+
+D&A Actual :=
+CALCULATE([Actual], DimAccount[PnLGroup] = "D&A")
+
+EBIT Actual :=
+[EBITDA Actual] + [D&A Actual]
+
+Actual YTD :=
+TOTALYTD([Actual], DimDate[Date])
+
+Budget YTD :=
+TOTALYTD([Budget], DimDate[Date])
+
+Revenue YTD :=
+TOTALYTD([Revenue Actual], DimDate[Date])
+
+EBITDA YTD :=
+TOTALYTD([EBITDA Actual], DimDate[Date])
+
+Actual PY :=
+CALCULATE([Actual], SAMEPERIODLASTYEAR(DimDate[Date]))
+
+YoY € :=
+[Actual] - [Actual PY]
+
+YoY % :=
+DIVIDE([YoY €], ABS([Actual PY]))
+
+Rolling 12M Actual :=
+CALCULATE(
+    [Actual],
+    DATESINPERIOD(DimDate[Date], MAX(DimDate[Date]), -12, MONTH)
+)
+
+Full Year Outlook :=
+[Actual] + [Forecast]
+
+Full Year Outlook vs Budget :=
+[Full Year Outlook] - [Budget]

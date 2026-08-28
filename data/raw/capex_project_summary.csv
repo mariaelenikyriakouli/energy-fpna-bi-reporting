@@ -1,0 +1,4 @@
+﻿ProjectID,Project,Category,InitialInvestmentEUR,DiscountRate,NPVEUR,IRR,PaybackYears,Recommendation
+CAPEX-001,Solar PV & Battery Storage,Renewables,-2100000,0.085,827186.4,0.185463,3.96,Proceed
+CAPEX-002,Fleet Electrification,Operations,-4200000,0.085,499146.46,0.11702,4.79,Review
+CAPEX-003,Distribution Hub Automation,Logistics,-3500000,0.085,-789441.99,0.018741,6.55,Reject
